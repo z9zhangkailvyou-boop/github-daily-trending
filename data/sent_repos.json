@@ -1,9 +1,4 @@
 {
-  "mist-8659/windows-mouse-keyboard-sharing-kvm": "2026-11-30",
-  "flint63-code/gitdesk-windows": "2026-11-30",
-  "Loris-593/notebook-fan-control-windows": "2026-11-30",
-  "Riven-639/windows-dwm-blur-glass-customizer": "2026-11-30",
-  "Ash793318/windows-hardware-monitor": "2026-11-30",
   "Nwflower/Reims-Go": "2026-12-01",
   "Kite725/doom-engine-windows": "2026-12-01",
   "Delta-0126/unity-game-modding-framework": "2026-12-01",
@@ -32,5 +27,9 @@
   "HKUDS/Game-Anything": "2026-12-07",
   "google-deepmind/formal-papers": "2026-12-07",
   "atomsprout/vphone-windows": "2026-12-07",
-  "MiniMax-AI/MFlashKV": "2026-12-07"
+  "MiniMax-AI/MFlashKV": "2026-12-07",
+  "BilibiliSponsorBlock/plugin": "2026-12-08",
+  "liebridunin1973/meshmuse": "2026-12-08",
+  "vercel-labs/tui": "2026-12-08",
+  "shengshu-ai/Vidu-S3": "2026-12-08"
 }
