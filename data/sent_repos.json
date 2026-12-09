@@ -1,9 +1,4 @@
 {
-  "Nwflower/Reims-Go": "2026-12-01",
-  "Kite725/doom-engine-windows": "2026-12-01",
-  "Delta-0126/unity-game-modding-framework": "2026-12-01",
-  "Forge2104/subnautica-multiplayer-mod": "2026-12-01",
-  "elkar116/windows-gamepad-xinput-emulator": "2026-12-01",
   "Wangdev0/ebti": "2026-12-02",
   "EchoStretch/kstuff-ng": "2026-12-02",
   "paipiange/uncensored-nsfw-ai-zh": "2026-12-02",
@@ -31,5 +26,10 @@
   "BilibiliSponsorBlock/plugin": "2026-12-08",
   "liebridunin1973/meshmuse": "2026-12-08",
   "vercel-labs/tui": "2026-12-08",
-  "shengshu-ai/Vidu-S3": "2026-12-08"
+  "shengshu-ai/Vidu-S3": "2026-12-08",
+  "RitOnchain/awesome-claude-trading": "2026-12-09",
+  "sai2fast/zword": "2026-12-09",
+  "QwinkleTee/fastsh": "2026-12-09",
+  "Aditya1404Sal/wasmdroid": "2026-12-09",
+  "bunnymarcus/nano-banana-3-api": "2026-12-09"
 }
