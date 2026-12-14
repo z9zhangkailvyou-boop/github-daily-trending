@@ -1,9 +1,4 @@
 {
-  "gamingwithhomie/larp": "2026-12-06",
-  "GTA-Vl-Port-PC/.github": "2026-12-06",
-  "DimitriFourny/vibeOS": "2026-12-06",
-  "xikhar/pixelcore": "2026-12-06",
-  "viante-ai/free-face-recognition": "2026-12-06",
   "larpcity/larp": "2026-12-07",
   "HKUDS/Game-Anything": "2026-12-07",
   "google-deepmind/formal-papers": "2026-12-07",
@@ -37,5 +32,10 @@
   "petergpt/cpp-3d-styles": "2026-12-13",
   "ShintoKosei/Opusetta": "2026-12-13",
   "hejingzhouai/geminidock": "2026-12-13",
-  "huami1314/Facet": "2026-12-13"
+  "huami1314/Facet": "2026-12-13",
+  "philschmidd/veyra-wallet": "2026-12-14",
+  "lovisdotio/cloud-lab": "2026-12-14",
+  "lostfnm/hotd0g": "2026-12-14",
+  "zhenbai123/GPT-code-video-skills": "2026-12-14",
+  "cayden970207/nb3-pixel-character-craft": "2026-12-14"
 }
