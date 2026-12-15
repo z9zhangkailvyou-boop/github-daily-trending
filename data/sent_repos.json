@@ -1,9 +1,4 @@
 {
-  "larpcity/larp": "2026-12-07",
-  "HKUDS/Game-Anything": "2026-12-07",
-  "google-deepmind/formal-papers": "2026-12-07",
-  "atomsprout/vphone-windows": "2026-12-07",
-  "MiniMax-AI/MFlashKV": "2026-12-07",
   "BilibiliSponsorBlock/plugin": "2026-12-08",
   "liebridunin1973/meshmuse": "2026-12-08",
   "vercel-labs/tui": "2026-12-08",
@@ -37,5 +32,10 @@
   "lovisdotio/cloud-lab": "2026-12-14",
   "lostfnm/hotd0g": "2026-12-14",
   "zhenbai123/GPT-code-video-skills": "2026-12-14",
-  "cayden970207/nb3-pixel-character-craft": "2026-12-14"
+  "cayden970207/nb3-pixel-character-craft": "2026-12-14",
+  "walidboulanouar/freefall": "2026-12-15",
+  "saadkamal/opensky": "2026-12-15",
+  "Exploit-Garbage/Plumb": "2026-12-15",
+  "xsser/agx": "2026-12-15",
+  "Dgkncn/antigravity-breakarmor": "2026-12-15"
 }
