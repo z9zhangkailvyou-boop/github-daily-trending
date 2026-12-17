@@ -1,9 +1,4 @@
 {
-  "RitOnchain/awesome-claude-trading": "2026-12-09",
-  "sai2fast/zword": "2026-12-09",
-  "QwinkleTee/fastsh": "2026-12-09",
-  "Aditya1404Sal/wasmdroid": "2026-12-09",
-  "bunnymarcus/nano-banana-3-api": "2026-12-09",
   "tiann/iDroid": "2026-12-10",
   "51bodila/quant-trading-math": "2026-12-10",
   "Misakago/langcore-live2d-studio": "2026-12-10",
@@ -37,5 +32,10 @@
   "ds-kimi/keytremor": "2026-12-16",
   "vanwayplus/open_solved_jepa": "2026-12-16",
   "IdentityCop/car-negotiation-skill": "2026-12-16",
-  "bharinosha/portfolio-analysis": "2026-12-16"
+  "bharinosha/portfolio-analysis": "2026-12-16",
+  "lymvista/DeskDive": "2026-12-17",
+  "azakhary/humanoit": "2026-12-17",
+  "SirilLM/siri-llm": "2026-12-17",
+  "nexu-io/opentv": "2026-12-17",
+  "icodehq/icode-dive": "2026-12-17"
 }
