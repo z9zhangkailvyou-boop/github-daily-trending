@@ -1,9 +1,4 @@
 {
-  "51bodila/all-uncensored-ai": "2026-12-11",
-  "QwenLM/Qwen-SVG": "2026-12-11",
-  "anshpay/simbox": "2026-12-11",
-  "RitOnchain/awesome-free-ai-apis": "2026-12-11",
-  "anomalyco/tear": "2026-12-11",
   "CustodianSpire/Lossless-Scaling-2026": "2026-12-12",
   "maobao-ai/banana3-25d-parallax": "2026-12-12",
   "ACE-Music/ACE-Music-V1-Flash": "2026-12-12",
@@ -37,5 +32,10 @@
   "naklecha/caramel-2": "2026-12-18",
   "xzx34/PaperDraw": "2026-12-18",
   "TiElixir/blender-anything": "2026-12-18",
-  "arkanapatrick/AI-Waifu-Generator": "2026-12-18"
+  "arkanapatrick/AI-Waifu-Generator": "2026-12-18",
+  "anthropics/rattle": "2026-12-19",
+  "jonathanmuller/NoModem": "2026-12-19",
+  "51bodila/101-percent-of-astra-6.3": "2026-12-19",
+  "stefaniaeth2/uncensored-ai-photo-video-generator": "2026-12-19",
+  "web-casa/divemakeup": "2026-12-19"
 }
