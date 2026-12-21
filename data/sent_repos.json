@@ -1,9 +1,4 @@
 {
-  "anomalyco/blood": "2026-12-13",
-  "petergpt/cpp-3d-styles": "2026-12-13",
-  "ShintoKosei/Opusetta": "2026-12-13",
-  "hejingzhouai/geminidock": "2026-12-13",
-  "huami1314/Facet": "2026-12-13",
   "philschmidd/veyra-wallet": "2026-12-14",
   "lovisdotio/cloud-lab": "2026-12-14",
   "lostfnm/hotd0g": "2026-12-14",
@@ -37,5 +32,10 @@
   "Bndrwe/bob": "2026-12-20",
   "khanhduytran0/3uFPSync": "2026-12-20",
   "jd-opensource/AnyDive": "2026-12-20",
-  "TestingSpecialist999/Global-AI-API-Gateway-Rankings": "2026-12-20"
+  "TestingSpecialist999/Global-AI-API-Gateway-Rankings": "2026-12-20",
+  "tiestorekeeperclient/Lossless-Scaling-Desktop": "2026-12-21",
+  "Sudhendra/pretrain-index": "2026-12-21",
+  "RitOnchain/opentick": "2026-12-21",
+  "soci-art/3uFPSync-iOS": "2026-12-21",
+  "LEXUGE/robotic": "2026-12-21"
 }
