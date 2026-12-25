@@ -1,9 +1,4 @@
 {
-  "lymvista/DeskDive": "2026-12-17",
-  "azakhary/humanoit": "2026-12-17",
-  "SirilLM/siri-llm": "2026-12-17",
-  "nexu-io/opentv": "2026-12-17",
-  "icodehq/icode-dive": "2026-12-17",
   "yushu-ing/MacOverseas": "2026-12-18",
   "naklecha/caramel-2": "2026-12-18",
   "xzx34/PaperDraw": "2026-12-18",
@@ -37,5 +32,10 @@
   "houlong-xiong/Harmonic-Reasoning": "2026-12-24",
   "taehnkim/webxtract": "2026-12-24",
   "madriztra/Madify": "2026-12-24",
-  "context-dot-dev/slopsans": "2026-12-24"
+  "context-dot-dev/slopsans": "2026-12-24",
+  "yetone/alma": "2026-12-25",
+  "cvhris144/uncensored-ai-photo-video-generators": "2026-12-25",
+  "xingrui7878-crypto/LokoSpace-AI-Desktop": "2026-12-25",
+  "khang99kl/ai-pentest": "2026-12-25",
+  "adaptyteam/paywall-expert": "2026-12-25"
 }
